@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1f3a">
+<meta name="description" content="FC Online Store — serviços digitais, tecnológicos e empresariais em Angola.">
+<title>FC Online Store | Serviços profissionais</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#"><span class="brand-mark">FC</span><span>FC <b>ONLINE STORE</b><small>FABRÍCIO CACUMBA (SU), LDA.</small></span></a>
+  <nav><a href="#servicos" data-pt="Serviços" data-en="Services">Serviços</a><a href="#como-funciona" data-pt="Como funciona" data-en="How it works">Como funciona</a><a href="#contacto" data-pt="Contactos" data-en="Contact">Contactos</a></nav>
+  <div class="header-actions"><button class="lang" id="langBtn">EN</button><button class="cart-button" id="openCart">Carrinho <span id="cartCount">0</span></button><button class="menu-btn" id="menuBtn">☰</button></div>
+</header>
+<main>
+<section class="hero">
+ <div class="hero-inner">
+  <div class="eyebrow">FC · DIGITAL & BUSINESS SERVICES</div>
+  <h1 data-pt="Serviços profissionais para levar os seus projectos mais longe." data-en="Professional services to take your projects further.">Serviços profissionais para levar os seus projectos mais longe.</h1>
+  <p data-pt="Escolha o serviço, consulte os valores de referência e envie o seu pedido à nossa equipa. Cada projecto é confirmado com escopo, prazo e condições definidos." data-en="Choose a service, review indicative prices and send your request to our team. Every project is confirmed with an agreed scope, timeline and terms.">Escolha o serviço, consulte os valores de referência e envie o seu pedido à nossa equipa. Cada projecto é confirmado com escopo, prazo e condições definidos.</p>
+  <a class="btn gold" href="#servicos" data-pt="Explorar serviços" data-en="Explore services">Explorar serviços</a>
+  <div class="hero-note"><span>✓</span><span data-pt="Atendimento em português e inglês · Viana, Luanda – Angola" data-en="Portuguese and English support · Viana, Luanda – Angola">Atendimento em português e inglês · Viana, Luanda – Angola</span></div>
+ </div>
+ <div class="hero-art"><div class="art-card"><span>FC</span><b>IDEIAS → SOLUÇÕES</b><small>TECNOLOGIA · CRIATIVIDADE · NEGÓCIOS</small></div><div class="art-orbit"></div></div>
+</section>
+<section class="catalog section" id="servicos">
+ <div class="section-title"><div><div class="eyebrow dark">CATÁLOGO DE SERVIÇOS</div><h2 data-pt="Encontre a solução certa." data-en="Find the right solution.">Encontre a solução certa.</h2><p data-pt="Preços indicativos em kwanzas. O valor final depende do âmbito e dos requisitos do pedido." data-en="Indicative prices in Angolan kwanza. Final pricing depends on the scope and requirements.">Preços indicativos em kwanzas. O valor final depende do âmbito e dos requisitos do pedido.</p></div><input id="search" class="search" placeholder="Pesquisar serviço..." aria-label="Pesquisar serviço"></div>
+ <div class="filters" id="filters"></div><div class="product-grid" id="productGrid"></div>
+</section>
+<section class="how section" id="como-funciona"><div class="section-title centered"><div class="eyebrow dark">PROCESSO SIMPLES</div><h2 data-pt="Do pedido à entrega." data-en="From request to delivery.">Do pedido à entrega.</h2></div><div class="steps"><article><span>01</span><h3 data-pt="Escolha" data-en="Choose">Escolha</h3><p data-pt="Seleccione os serviços de que precisa." data-en="Select the services you need.">Seleccione os serviços de que precisa.</p></article><article><span>02</span><h3 data-pt="Pedido" data-en="Request">Pedido</h3><p data-pt="Envie os detalhes e os seus contactos." data-en="Send the details and your contact information.">Envie os detalhes e os seus contactos.</p></article><article><span>03</span><h3 data-pt="Confirmação" data-en="Confirmation">Confirmação</h3><p data-pt="A FC confirma escopo, prazo, preço e pagamento." data-en="FC confirms scope, timeline, price and payment.">A FC confirma escopo, prazo, preço e pagamento.</p></article><article><span>04</span><h3 data-pt="Execução" data-en="Delivery">Execução</h3><p data-pt="O trabalho começa após aprovação das condições." data-en="Work starts after the terms are approved.">O trabalho começa após aprovação das condições.</p></article></div></section>
+<section class="contact-band" id="contacto"><div><div class="eyebrow">FC – FABRÍCIO CACUMBA (SU), LDA.</div><h2 data-pt="Tem um projecto personalizado?" data-en="Have a custom project?">Tem um projecto personalizado?</h2><p data-pt="Fale connosco para solicitar uma proposta adaptada à sua necessidade." data-en="Contact us for a proposal tailored to your needs.">Fale connosco para solicitar uma proposta adaptada à sua necessidade.</p></div><a class="btn gold" href="https://wa.me/244973766025" target="_blank" rel="noopener">WhatsApp · +244 973 766 025</a></section>
+</main>
+<footer><b>FC – Fabrício Cacumba (SU), Lda.</b><span>Viana, Luanda – Angola · fabriciocacumbasulda@gmail.com</span><span>© <span id="year"></span> FC. Todos os direitos reservados.</span></footer>
+
+<div class="drawer-backdrop" id="backdrop"></div><aside class="cart-drawer" id="cartDrawer" aria-label="Carrinho"><div class="drawer-head"><h2 data-pt="O seu pedido" data-en="Your request">O seu pedido</h2><button id="closeCart" class="xbtn">×</button></div><div id="cartItems" class="cart-items"></div><div class="cart-total"><span data-pt="Total indicativo" data-en="Indicative total">Total indicativo</span><b id="cartTotal">0 Kz</b></div><button class="btn gold full" id="checkoutBtn" data-pt="Continuar pedido" data-en="Continue request">Continuar pedido</button><p class="tiny" data-pt="O valor é indicativo. A FC confirmará o orçamento antes de iniciar o serviço." data-en="This amount is indicative. FC will confirm the quotation before work begins.">O valor é indicativo. A FC confirmará o orçamento antes de iniciar o serviço.</p></aside>
+
+<div class="modal-backdrop" id="checkoutModal"><section class="modal"><div class="drawer-head"><h2 data-pt="Finalizar pedido" data-en="Submit request">Finalizar pedido</h2><button class="xbtn" id="closeCheckout">×</button></div><form id="orderForm">
+<label>Nome completo<input required name="name" autocomplete="name"></label><label>E-mail<input required type="email" name="email" autocomplete="email"></label><label>Telefone / WhatsApp<input required name="phone" placeholder="+244 ..."></label><label data-pt="Empresa (opcional)" data-en="Company (optional)">Empresa (opcional)<input name="company"></label><label data-pt="Detalhes e requisitos do serviço" data-en="Service details and requirements">Detalhes e requisitos do serviço<textarea name="details" rows="3" placeholder="Descreva brevemente o que pretende..."></textarea></label>
+<label data-pt="Preferência de pagamento" data-en="Payment preference">Preferência de pagamento<select name="payment"><option value="Transferência bancária">Transferência bancária</option><option value="Pagamento presencial / acordado">Pagamento presencial / acordado</option><option value="Solicitar link de pagamento online">Solicitar link de pagamento online</option></select></label>
+<p class="tiny" data-pt="Não recolhemos dados de cartões. Para pagamentos online, a FC enviará um link seguro ou instruções após validar o pedido. Dados bancários são fornecidos directamente pela FC." data-en="We do not collect card details. For online payments, FC will send a secure payment link or instructions after reviewing the request. Bank details are provided directly by FC.">Não recolhemos dados de cartões. Para pagamentos online, a FC enviará um link seguro ou instruções após validar o pedido. Dados bancários são fornecidos directamente pela FC.</p>
+<button class="btn gold full" type="submit" data-pt="Enviar pedido pelo WhatsApp" data-en="Send request via WhatsApp">Enviar pedido pelo WhatsApp</button></form></section></div>
+<script src="app.js"></script>
+</body></html>
