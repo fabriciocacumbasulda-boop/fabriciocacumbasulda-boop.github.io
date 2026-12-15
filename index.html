@@ -1,87 +1,852 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="FC – Fabrício Cacumba (SU), LDA. Comércio e prestação de serviços em Viana, Luanda. Soluções Microsoft, assistência técnica, design, comunicação e serviços gráficos.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FC - Fabrício Cacumba (SU), LDA. Tecnologia, desenvolvimento web, marketing digital, design e serviços empresariais em Angola.">
   <meta name="theme-color" content="#0b1f3a">
-  <title>FC – Fabrício Cacumba (SU), LDA. | Comércio e Serviços</title>
+  <title>FC | Fabrício Cacumba (SU), LDA.</title>
+
   <style>
-    :root{--navy:#0b1f3a;--navy2:#12365b;--gold:#c8a45d;--ink:#172235;--muted:#64748b;--paper:#f6f8fb;--white:#fff;--line:#e5eaf1}
-    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
-    a{color:inherit;text-decoration:none}.container{width:min(1140px,92%);margin:auto}
-    .topbar{background:#07172b;color:#dbe5f1;font-size:.86rem;padding:9px 0}.topbar .container{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-    header{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-    .brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--navy);letter-spacing:.01em}.mark{width:44px;height:44px;border-radius:12px;background:var(--navy);display:grid;place-items:center;color:var(--gold);font-weight:900;font-size:1.2rem;border:1px solid #d6bd88}
-    .brand small{display:block;font-size:.68rem;letter-spacing:.14em;color:var(--muted);font-weight:700}
-    nav{display:flex;align-items:center;gap:25px;font-size:.92rem;font-weight:650;color:#334155}nav a:hover{color:#a27b35}
-    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:8px;background:var(--gold);color:#101c2c;font-weight:800;border:1px solid var(--gold);transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.04)}.btn.outline{background:transparent;color:#fff;border-color:#ffffff80}
-    .menu{display:none;background:none;border:0;font-size:1.6rem;color:var(--navy)}
-    .hero{background:radial-gradient(circle at 82% 20%,#234b70 0,#102c4a 32%,#091b31 75%);color:#fff;padding:92px 0 86px;overflow:hidden;position:relative}
-    .hero:after{content:"FC";position:absolute;right:5%;bottom:-100px;font-size:clamp(18rem,40vw,34rem);font-weight:900;line-height:1;color:#ffffff08;pointer-events:none}
-    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center;position:relative;z-index:1}
-    .eyebrow{color:var(--gold);font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;font-weight:800}
-    h1{font-size:clamp(2.5rem,5.4vw,4.6rem);line-height:1.07;letter-spacing:-.045em;margin:17px 0 22px;max-width:760px}
-    .hero p{font-size:1.12rem;color:#d5e0ed;max-width:620px;margin:0 0 30px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}
-    .hero-card{border:1px solid #ffffff30;background:#ffffff0d;border-radius:18px;padding:27px;backdrop-filter:blur(8px);box-shadow:0 24px 60px #0002}
-    .hero-card .big{font-size:2.3rem;color:var(--gold);font-weight:850;line-height:1.1}.hero-card h3{margin:8px 0;color:#fff}.hero-card p{font-size:.95rem;margin:0;color:#c8d5e3}
-    section{padding:82px 0}.section-head{max-width:720px;margin-bottom:38px}.section-head h2{font-size:clamp(2rem,3.6vw,3rem);line-height:1.12;color:var(--navy);letter-spacing:-.035em;margin:10px 0 14px}.section-head p{color:var(--muted);margin:0}
-    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-panel{background:var(--paper);border-left:4px solid var(--gold);padding:30px;border-radius:0 14px 14px 0}
-    .about-panel strong{color:var(--navy)}.values{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:22px}.value{padding:16px;background:#fff;border:1px solid var(--line);border-radius:10px;font-weight:700;color:var(--navy)}.value span{color:var(--gold);margin-right:8px}
-    .services{background:var(--paper)}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px;transition:.2s}.service:hover{transform:translateY(-5px);box-shadow:0 16px 35px #102b4b12;border-color:#d7c08e}
-    .service-icon{width:48px;height:48px;border-radius:12px;background:#f5eddd;color:#9b742d;display:grid;place-items:center;font-size:1.35rem;margin-bottom:20px}.service h3{margin:0 0 10px;color:var(--navy);font-size:1.2rem}.service p{color:var(--muted);margin:0 0 15px}.service ul{padding-left:18px;color:#475569;margin:0;font-size:.93rem}
-    .promise-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.promise{padding:24px 0;border-top:2px solid var(--gold)}.promise h3{color:var(--navy);margin:0 0 8px}.promise p{color:var(--muted);margin:0}
-    .cta{background:var(--navy);color:#fff;padding:62px 0}.cta-row{display:flex;align-items:center;justify-content:space-between;gap:28px}.cta h2{font-size:clamp(1.8rem,3.4vw,2.7rem);line-height:1.15;margin:8px 0}.cta p{color:#c9d6e4;margin:0}
-    .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:45px}.contact-list{display:grid;gap:14px}.contact-item{display:flex;gap:14px;align-items:flex-start;padding:17px;border:1px solid var(--line);border-radius:12px}.contact-icon{color:#9b742d;font-size:1.25rem}.contact-item b{display:block;color:var(--navy)}.contact-item span{color:var(--muted);font-size:.95rem}
-    .contact-box{background:var(--paper);padding:30px;border-radius:16px}.contact-box h3{color:var(--navy);margin-top:0}.contact-box p{color:var(--muted)}
-    footer{background:#07172b;color:#cbd5e1;padding:28px 0;font-size:.88rem}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-row strong{color:#fff}
-    @media(max-width:850px){nav{display:none;position:absolute;top:78px;left:0;right:0;background:#fff;padding:18px 4%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:15px}nav.open{display:flex}.menu{display:block}.nav>.btn{display:none}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:70px 0}.hero-card{max-width:460px}.service-grid{grid-template-columns:1fr 1fr}.cta-row{align-items:flex-start;flex-direction:column}}
-    @media(max-width:560px){section{padding:62px 0}.service-grid,.promise-grid,.values{grid-template-columns:1fr}.topbar .container{font-size:.78rem}.brand{font-size:.9rem}.brand small{font-size:.59rem}}
+    :root {
+      --navy: #0b1f3a;
+      --navy-light: #12365b;
+      --gold: #c8a45d;
+      --white: #ffffff;
+      --light: #f4f6f9;
+      --text: #263445;
+      --muted: #667487;
+      --shadow: 0 12px 35px rgba(11,31,58,.09);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.7;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    .topbar {
+      background: var(--navy);
+      color: white;
+      padding: 9px 0;
+      font-size: 13px;
+    }
+
+    .topbar-content {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    header {
+      background: white;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 3px 15px rgba(0,0,0,.06);
+    }
+
+    .navbar {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 29px;
+      font-weight: 900;
+      color: var(--navy);
+      letter-spacing: 2px;
+    }
+
+    .logo span {
+      color: var(--gold);
+    }
+
+    .logo small {
+      display: block;
+      font-size: 9px;
+      letter-spacing: 2px;
+      font-weight: 600;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
+
+    nav a {
+      color: var(--navy);
+      font-size: 14px;
+      font-weight: 700;
+      transition: .3s;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+    }
+
+    .nav-contact {
+      background: var(--navy);
+      color: white;
+      padding: 11px 18px;
+      border-radius: 5px;
+    }
+
+    .menu-toggle {
+      display: none;
+      border: 0;
+      background: transparent;
+      color: var(--navy);
+      font-size: 28px;
+      cursor: pointer;
+    }
+
+    .hero {
+      background:
+        linear-gradient(110deg, rgba(7,25,47,.96), rgba(18,54,91,.88)),
+        url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1800&q=85");
+      background-size: cover;
+      background-position: center;
+      color: white;
+      padding: 115px 0;
+    }
+
+    .hero-content {
+      max-width: 760px;
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      text-transform: uppercase;
+      font-weight: 800;
+      font-size: 13px;
+      letter-spacing: 3px;
+      margin-bottom: 15px;
+    }
+
+    .hero h1 {
+      font-size: clamp(36px, 6vw, 58px);
+      line-height: 1.15;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 span {
+      color: var(--gold);
+    }
+
+    .hero p {
+      color: #e1e8f0;
+      max-width: 650px;
+      font-size: 17px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 13px 23px;
+      border-radius: 5px;
+      font-weight: 700;
+      transition: .3s;
+      text-align: center;
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      color: var(--navy);
+    }
+
+    .btn-gold:hover {
+      background: white;
+      transform: translateY(-3px);
+    }
+
+    .btn-outline {
+      border: 1px solid rgba(255,255,255,.7);
+      color: white;
+      margin-left: 10px;
+    }
+
+    .btn-outline:hover {
+      background: white;
+      color: var(--navy);
+    }
+
+    section {
+      padding: 85px 0;
+    }
+
+    .section-heading {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 45px;
+    }
+
+    .section-heading .eyebrow {
+      color: var(--gold);
+    }
+
+    .section-heading h2 {
+      color: var(--navy);
+      font-size: clamp(28px, 4vw, 38px);
+      margin-bottom: 12px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+    }
+
+    .about {
+      background: var(--light);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 55px;
+      align-items: center;
+    }
+
+    .about h2 {
+      color: var(--navy);
+      font-size: 34px;
+      line-height: 1.25;
+      margin-bottom: 20px;
+    }
+
+    .about p {
+      color: var(--muted);
+      margin-bottom: 15px;
+    }
+
+    .about-panel {
+      background: var(--navy);
+      color: white;
+      padding: 35px;
+      border-radius: 10px;
+      border-bottom: 5px solid var(--gold);
+    }
+
+    .about-panel h3 {
+      color: var(--gold);
+      margin-bottom: 12px;
+    }
+
+    .about-panel p {
+      color: #e1e8f0;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .service-card {
+      background: white;
+      border: 1px solid #e8edf3;
+      border-radius: 9px;
+      padding: 29px 25px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      transition: .3s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-7px);
+      border-color: var(--gold);
+    }
+
+    .service-number {
+      color: var(--gold);
+      font-size: 14px;
+      font-weight: 900;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    .service-card h3 {
+      color: var(--navy);
+      font-size: 21px;
+      margin-bottom: 13px;
+    }
+
+    .service-card p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .service-card ul {
+      list-style: none;
+      margin-bottom: 23px;
+      flex-grow: 1;
+    }
+
+    .service-card li {
+      color: var(--text);
+      font-size: 14px;
+      padding: 6px 0 6px 20px;
+      position: relative;
+    }
+
+    .service-card li::before {
+      content: "✓";
+      color: var(--gold);
+      position: absolute;
+      left: 0;
+      font-weight: 900;
+    }
+
+    .service-card .btn {
+      background: var(--navy);
+      color: white;
+      font-size: 13px;
+    }
+
+    .service-card .btn:hover {
+      background: var(--gold);
+      color: var(--navy);
+    }
+
+    .values {
+      background: var(--navy);
+      color: white;
+    }
+
+    .values .section-heading h2 {
+      color: white;
+    }
+
+    .values .section-heading p {
+      color: #d5deea;
+    }
+
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .value-card {
+      padding: 27px;
+      border: 1px solid rgba(255,255,255,.15);
+      border-radius: 8px;
+    }
+
+    .value-card h3 {
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+
+    .value-card p {
+      color: #d5deea;
+      font-size: 14px;
+    }
+
+    .cta {
+      background: var(--light);
+      text-align: center;
+    }
+
+    .cta h2 {
+      color: var(--navy);
+      font-size: 34px;
+      margin-bottom: 12px;
+    }
+
+    .cta p {
+      color: var(--muted);
+      max-width: 650px;
+      margin: 0 auto 25px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 35px;
+    }
+
+    .contact-info {
+      background: var(--navy);
+      color: white;
+      border-radius: 9px;
+      padding: 35px;
+    }
+
+    .contact-info h3 {
+      color: var(--gold);
+      margin-bottom: 20px;
+      font-size: 23px;
+    }
+
+    .contact-info p {
+      margin-bottom: 17px;
+      color: #e1e8f0;
+      overflow-wrap: anywhere;
+    }
+
+    .contact-info strong {
+      color: white;
+    }
+
+    .contact-action {
+      display: inline-block;
+      margin-top: 12px;
+      background: var(--gold);
+      color: var(--navy);
+      padding: 12px 20px;
+      border-radius: 5px;
+      font-weight: 800;
+    }
+
+    .contact-message {
+      padding: 20px 5px;
+    }
+
+    .contact-message h3 {
+      color: var(--navy);
+      font-size: 25px;
+      margin-bottom: 15px;
+    }
+
+    .contact-message p {
+      color: var(--muted);
+      margin-bottom: 15px;
+    }
+
+    footer {
+      background: #07182c;
+      color: #d5deea;
+      padding: 27px 0;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    footer strong {
+      color: var(--gold);
+    }
+
+    @media (max-width: 850px) {
+      .menu-toggle {
+        display: block;
+      }
+
+      nav {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        right: 0;
+        background: white;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 20px 5%;
+        gap: 18px;
+        box-shadow: 0 10px 20px rgba(0,0,0,.08);
+      }
+
+      nav.active {
+        display: flex;
+      }
+
+      .nav-contact {
+        text-align: center;
+      }
+
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 560px) {
+      .topbar-content {
+        justify-content: center;
+        text-align: center;
+      }
+
+      .hero {
+        padding: 85px 0;
+      }
+
+      .hero p {
+        font-size: 15px;
+      }
+
+      .btn-outline {
+        margin: 12px 0 0;
+      }
+
+      section {
+        padding: 65px 0;
+      }
+
+      .services-grid,
+      .values-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .about-panel,
+      .contact-info {
+        padding: 25px;
+      }
+    }
   </style>
 </head>
+
 <body>
-  <div class="topbar"><div class="container"><span>Viana · Luanda, Angola</span><span>Comércio e prestação de serviços</span></div></div>
-  <header><div class="container nav">
-    <a class="brand" href="#inicio"><span class="mark">FC</span><span>FABRÍCIO CACUMBA<small>(SU), LDA. · COMÉRCIO E SERVIÇOS</small></span></a>
-    <nav id="nav"><a href="#inicio">Início</a><a href="#empresa">A empresa</a><a href="#servicos">Serviços</a><a href="#valores">Diferenciais</a><a href="#contactos">Contactos</a></nav>
-    <a class="btn" href="https://wa.me/244973766025" target="_blank" rel="noopener">Fale connosco</a>
-    <button class="menu" aria-label="Abrir menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
-  </div></header>
+
+  <div class="topbar">
+    <div class="container topbar-content">
+      <span>Viana, Luanda – Angola</span>
+      <span>973 766 025 | 956 104 707</span>
+    </div>
+  </div>
+
+  <header>
+    <div class="container navbar">
+      <a href="#inicio" class="logo">F<span>C</span>
+        <small>FABRÍCIO CACUMBA (SU), LDA.</small>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Abrir menu" aria-expanded="false">☰</button>
+
+      <nav id="navMenu">
+        <a href="#inicio">Início</a>
+        <a href="#empresa">A Empresa</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#valores">Os Nossos Valores</a>
+        <a href="#contactos" class="nav-contact">Contactos</a>
+      </nav>
+    </div>
+  </header>
+
   <main>
-    <section class="hero" id="inicio"><div class="container hero-grid">
-      <div><div class="eyebrow">Soluções para pessoas e organizações</div>
-        <h1>Ideias, tecnologia e serviços que fazem avançar.</h1>
-        <p>A FC – Fabrício Cacumba (SU), LDA. actua no comércio e na prestação de serviços, oferecendo soluções práticas, eficientes e orientadas às necessidades de cada cliente.</p>
-        <div class="hero-actions"><a class="btn" href="#servicos">Conheça os nossos serviços</a><a class="btn outline" href="#contactos">Entre em contacto</a></div>
+    <section class="hero" id="inicio">
+      <div class="container hero-content">
+        <div class="eyebrow">Tecnologia • Inovação • Soluções</div>
+        <h1>Transformamos ideias em <span>soluções.</span></h1>
+        <p>
+          A FC – Fabrício Cacumba (SU), LDA. é uma empresa orientada
+          para soluções tecnológicas, digitais e empresariais,
+          comprometida com a qualidade, a inovação e o desenvolvimento
+          dos seus clientes.
+        </p>
+        <a href="#servicos" class="btn btn-gold">Conheça os nossos serviços</a>
+        <a href="#contactos" class="btn btn-outline">Fale connosco</a>
       </div>
-      <div class="hero-card"><div class="big">FC</div><h3>Compromisso com a qualidade.</h3><p>Trabalhamos com responsabilidade, inovação e foco na construção de relações duradouras com clientes e parceiros.</p></div>
-    </div></section>
-    <section id="empresa"><div class="container about-grid">
-      <div class="section-head"><div class="eyebrow">Quem somos</div><h2>Uma empresa orientada para soluções.</h2><p>A FC – Fabrício Cacumba (SU), LDA. é uma empresa angolana que actua nos sectores do comércio e da prestação de serviços. O nosso propósito é responder às necessidades de clientes individuais, empresas e instituições com soluções diversificadas e acessíveis.</p></div>
-      <div class="about-panel"><strong>A nossa missão</strong><p>Disponibilizar produtos e serviços de qualidade, apresentando soluções eficientes e acessíveis que contribuam para o desenvolvimento dos clientes e parceiros.</p><strong>A nossa visão</strong><p>Ser uma empresa de referência no mercado angolano, reconhecida pela diversidade dos seus serviços, inovação, credibilidade e capacidade de gerar soluções.</p></div>
-    </div></section>
-    <section class="services" id="servicos"><div class="container">
-      <div class="section-head"><div class="eyebrow">O que fazemos</div><h2>Serviços pensados para simplificar o seu trabalho.</h2><p>Combinamos ferramentas digitais, apoio técnico e comunicação visual para apoiar pessoas e organizações no seu dia a dia.</p></div>
-      <div class="service-grid">
-        <article class="service"><div class="service-icon">▦</div><h3>Soluções Microsoft</h3><p>Ferramentas para produtividade, organização e automatização de tarefas.</p><ul><li>Microsoft Word e Excel</li><li>PowerPoint e Access</li><li>Integração e soluções VBA</li></ul></article>
-        <article class="service"><div class="service-icon">⌘</div><h3>Assistência técnica</h3><p>Apoio técnico para manter os seus equipamentos funcionais e eficientes.</p><ul><li>Manutenção de computadores</li><li>Configuração de equipamentos</li><li>Instalação de software</li></ul></article>
-        <article class="service"><div class="service-icon">✧</div><h3>Design e comunicação</h3><p>Materiais visuais e institucionais para fortalecer a imagem da sua marca.</p><ul><li>Flyers e cartões</li><li>Apresentações e certificados</li><li>Logomarcas e papel timbrado</li><li>Materiais empresariais</li></ul></article>
+    </section>
+
+    <section class="about" id="empresa">
+      <div class="container about-grid">
+        <div>
+          <div class="eyebrow">Quem somos</div>
+          <h2>Soluções profissionais para pessoas e empresas.</h2>
+          <p>
+            A FC – Fabrício Cacumba (SU), LDA. actua nas áreas de
+            tecnologia e informática, desenvolvimento web, marketing
+            digital, design e comunicação e serviços empresariais.
+          </p>
+          <p>
+            Trabalhamos para compreender as necessidades de cada cliente
+            e apresentar soluções práticas, funcionais e adequadas aos
+            seus objectivos.
+          </p>
+          <p>
+            A nossa prioridade é construir relações de confiança,
+            oferecer um atendimento responsável e contribuir para a
+            modernização e eficiência dos negócios.
+          </p>
+        </div>
+
+        <div class="about-panel">
+          <h3>O nosso compromisso</h3>
+          <p>
+            Colocar a tecnologia, a criatividade e o profissionalismo
+            ao serviço dos nossos clientes, criando soluções que
+            acrescentam valor e promovem o crescimento.
+          </p>
+        </div>
       </div>
-    </div></section>
-    <section id="valores"><div class="container"><div class="section-head"><div class="eyebrow">A nossa forma de trabalhar</div><h2>Relações construídas com confiança.</h2><p>Os princípios que orientam cada serviço e cada parceria.</p></div>
-      <div class="promise-grid"><div class="promise"><h3>Ética e transparência</h3><p>Actuação clara e responsável em todas as relações profissionais.</p></div><div class="promise"><h3>Qualidade e excelência</h3><p>Dedicação à qualidade dos serviços e à melhoria contínua.</p></div><div class="promise"><h3>Compromisso com o cliente</h3><p>Atenção às necessidades de cada cliente e cumprimento das responsabilidades assumidas.</p></div></div>
-    </div></section>
-    <section class="cta"><div class="container cta-row"><div><div class="eyebrow">Vamos trabalhar juntos?</div><h2>Conte-nos do que precisa.</h2><p>Estamos disponíveis para conversar sobre o seu próximo projecto.</p></div><a class="btn" href="https://wa.me/244973766025?text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20os%20servi%C3%A7os%20da%20FC.">Solicitar atendimento</a></div></section>
-    <section id="contactos"><div class="container"><div class="section-head"><div class="eyebrow">Contactos</div><h2>Estamos ao seu alcance.</h2><p>Entre em contacto para solicitar informações, apresentar uma necessidade ou iniciar uma parceria.</p></div>
-      <div class="contact-grid"><div class="contact-list">
-        <a class="contact-item" href="https://wa.me/244973766025" target="_blank" rel="noopener"><span class="contact-icon">◉</span><span><b>WhatsApp / Telefone</b>+244 973 766 025</span></a>
-        <a class="contact-item" href="https://wa.me/244956104707" target="_blank" rel="noopener"><span class="contact-icon">◉</span><span><b>WhatsApp / Telefone</b>+244 956 104 707</span></a>
-        <a class="contact-item" href="mailto:fabriciocacumbasulda@gmail.com"><span class="contact-icon">✉</span><span><b>E-mail</b>fabriciocacumbasulda@gmail.com</span></a>
-        <div class="contact-item"><span class="contact-icon">⌖</span><span><b>Localização</b>Viana, Luanda – Angola</span></div>
-      </div><div class="contact-box"><h3>FC – Fabrício Cacumba (SU), LDA.</h3><p><strong>Comércio e prestação de serviços</strong></p><p>Serviços administrativos, informática, assistência técnica, manutenção de equipamentos, serviços gráficos, design, impressão, consultoria técnica e fornecimento de material relacionado com a actividade.</p><a class="btn" href="mailto:fabriciocacumbasulda@gmail.com?subject=Pedido%20de%20informa%C3%A7%C3%A3o%20-%20FC">Enviar e-mail</a></div></div>
-    </div></section>
+    </section>
+
+    <section id="servicos">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">O que fazemos</div>
+          <h2>Os nossos serviços</h2>
+          <p>
+            Conheça as nossas cinco áreas de actuação e encontre
+            soluções adequadas às suas necessidades pessoais ou empresariais.
+          </p>
+        </div>
+
+        <div class="services-grid">
+
+          <article class="service-card">
+            <div class="service-number">01 / TECNOLOGIA</div>
+            <h3>Tecnologia e Informática</h3>
+            <p>
+              Soluções técnicas para melhorar o funcionamento e a
+              segurança dos seus equipamentos e sistemas.
+            </p>
+            <ul>
+              <li>Assistência técnica e manutenção</li>
+              <li>Instalação e configuração de redes</li>
+              <li>Instalação e gestão de sistemas</li>
+              <li>Microsoft Office, Excel e VBA</li>
+              <li>Instalação e configuração de software</li>
+            </ul>
+            <a class="btn" target="_blank" rel="noopener"
+              href="https://wa.me/244973766025?text=Ol%C3%A1%2C%20FC!%20Tenho%20interesse%20em%20Tecnologia%20e%20Inform%C3%A1tica.%20Gostaria%20de%20receber%20mais%20informa%C3%A7%C3%B5es.">
+              Solicitar este serviço
+            </a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-number">02 / DESENVOLVIMENTO</div>
+            <h3>Desenvolvimento Web</h3>
+            <p>
+              Criamos soluções digitais para fortalecer a presença
+              online e optimizar os processos dos negócios.
+            </p>
+            <ul>
+              <li>Websites institucionais e empresariais</li>
+              <li>Lojas online</li>
+              <li>Aplicações web</li>
+              <li>Sistemas personalizados</li>
+            </ul>
+            <a class="btn" target="_blank" rel="noopener"
+              href="https://wa.me/244973766025?text=Ol%C3%A1%2C%20FC!%20Tenho%20interesse%20em%20Desenvolvimento%20Web.%20Gostaria%20de%20receber%20mais%20informa%C3%A7%C3%B5es.">
+              Solicitar este serviço
+            </a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-number">03 / MARKETING</div>
+            <h3>Marketing Digital</h3>
+            <p>
+              Estratégias digitais para aumentar a visibilidade,
+              alcançar públicos e promover marcas e negócios.
+            </p>
+            <ul>
+              <li>Gestão de redes sociais</li>
+              <li>Publicidade Meta Ads</li>
+              <li>Tráfego pago</li>
+              <li>Planeamento de campanhas</li>
+            </ul>
+            <a class="btn" target="_blank" rel="noopener"
+              href="https://wa.me/244973766025?text=Ol%C3%A1%2C%20FC!%20Tenho%20interesse%20em%20Marketing%20Digital.%20Gostaria%20de%20receber%20mais%20informa%C3%A7%C3%B5es.">
+              Solicitar este serviço
+            </a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-number">04 / CRIATIVIDADE</div>
+            <h3>Design e Comunicação</h3>
+            <p>
+              Desenvolvemos materiais visuais que ajudam marcas e
+              empresas a comunicar com profissionalismo.
+            </p>
+            <ul>
+              <li>Criação de identidade visual</li>
+              <li>Design gráfico</li>
+              <li>Catálogos comerciais</li>
+              <li>Branding e comunicação visual</li>
+            </ul>
+            <a class="btn" target="_blank" rel="noopener"
+              href="https://wa.me/244973766025?text=Ol%C3%A1%2C%20FC!%20Tenho%20interesse%20em%20Design%20e%20Comunica%C3%A7%C3%A3o.%20Gostaria%20de%20receber%20mais%20informa%C3%A7%C3%B5es.">
+              Solicitar este serviço
+            </a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-number">05 / EMPRESARIAL</div>
+            <h3>Serviços Empresariais</h3>
+            <p>
+              Materiais de apoio e comunicação para a organização,
+              identificação e apresentação profissional das empresas.
+            </p>
+            <ul>
+              <li>Cartões de visita</li>
+              <li>Cartões PVC</li>
+              <li>Blocos de factura</li>
+              <li>Papel timbrado</li>
+              <li>Apresentações em PowerPoint</li>
+            </ul>
+            <a class="btn" target="_blank" rel="noopener"
+              href="https://wa.me/244973766025?text=Ol%C3%A1%2C%20FC!%20Tenho%20interesse%20em%20Servi%C3%A7os%20Empresariais.%20Gostaria%20de%20receber%20mais%20informa%C3%A7%C3%B5es.">
+              Solicitar este serviço
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="values" id="valores">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">A nossa essência</div>
+          <h2>Porquê escolher a FC?</h2>
+          <p>
+            Acreditamos que bons resultados começam com compromisso,
+            responsabilidade e atenção às necessidades dos clientes.
+          </p>
+        </div>
+
+        <div class="values-grid">
+          <div class="value-card">
+            <h3>Profissionalismo</h3>
+            <p>
+              Trabalhamos com responsabilidade, organização e
+              dedicação em cada serviço.
+            </p>
+          </div>
+
+          <div class="value-card">
+            <h3>Inovação</h3>
+            <p>
+              Procuramos soluções actuais e funcionais para responder
+              aos desafios dos nossos clientes.
+            </p>
+          </div>
+
+          <div class="value-card">
+            <h3>Compromisso</h3>
+            <p>
+              Valorizamos a confiança, a comunicação transparente
+              e a satisfação dos clientes.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container">
+        <h2>Tem um projecto em mente?</h2>
+        <p>
+          Estamos disponíveis para conhecer as suas necessidades e
+          apresentar uma solução adequada. Entre em contacto com a FC.
+        </p>
+        <a class="btn btn-gold" target="_blank" rel="noopener"
+          href="https://wa.me/244973766025?text=Ol%C3%A1%2C%20FC!%20Gostaria%20de%20conhecer%20melhor%20os%20vossos%20servi%C3%A7os.">
+          Solicitar atendimento
+        </a>
+      </div>
+    </section>
+
+    <section id="contactos">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Fale connosco</div>
+          <h2>Contactos</h2>
+          <p>
+            Estamos prontos para ouvir as suas necessidades e ajudar
+            a encontrar a solução certa.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>FC – Fabrício Cacumba (SU), LDA.</h3>
+            <p><strong>Telefone / WhatsApp:</strong><br>
+              +244 973 766 025</p>
+            <p><strong>Telefone alternativo:</strong><br>
+              +244 956 104 707</p>
+            <p><strong>E-mail:</strong><br>
+              fabriciocacumbasulda@gmail.com</p>
+            <p><strong>Localização:</strong><br>
+              Viana, Luanda – Angola</p>
+
+            <a class="contact-action" target="_blank" rel="noopener"
+              href="https://wa.me/244973766025?text=Ol%C3%A1%2C%20FC!%20Entrei%20em%20contacto%20atrav%C3%A9s%20do%20vosso%20website.">
+              Conversar pelo WhatsApp
+            </a>
+          </div>
+
+          <div class="contact-message">
+            <h3>Vamos trabalhar juntos?</h3>
+            <p>
+              Seja para solicitar um serviço, esclarecer uma dúvida
+              ou apresentar uma proposta de parceria, a nossa equipa
+              está disponível para o atender.
+            </p>
+            <p>
+              Entre em contacto através dos nossos canais oficiais.
+              Será um prazer conhecer o seu projecto.
+            </p>
+            <a class="btn btn-gold"
+              href="mailto:fabriciocacumbasulda@gmail.com?subject=Contacto%20atrav%C3%A9s%20do%20website%20FC">
+              Enviar e-mail
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer><div class="container footer-row"><span>© <span id="year"></span> <strong>FC – Fabrício Cacumba (SU), LDA.</strong> Todos os direitos reservados.</span><span>Viana · Luanda · Angola</span></div></footer>
-  <script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));</script>
-</body></html>
+
+  <footer>
+    <div class="container">
+      <p>
+        © <span id="year"></span>
+        <strong>FC – Fabrício Cacumba (SU), LDA.</strong>
+        Todos os direitos reservados.
+      </p>
+      <p>Viana, Luanda – Angola</p>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navMenu = document.getElementById("navMenu");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navMenu.classList.toggle("active");
+      menuToggle.setAttribute("aria-expanded", isOpen);
+      menuToggle.textContent = isOpen ? "✕" : "☰";
+    });
+
+    document.querySelectorAll("#navMenu a").forEach(link => {
+      link.addEventListener("click", () => {
+        navMenu.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+      });
+    });
+
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>
